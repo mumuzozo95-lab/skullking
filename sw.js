@@ -1,4 +1,4 @@
-const CACHE_NAME = 'skull-king-v1';
+const CACHE_NAME = 'skull-king-v4';
 const STATIC_ASSETS = [
   './',
   './index.html',
